@@ -16,7 +16,7 @@
 ### 功能特性
 
 ✅ **双臂同时控制**
-✅ **高实时性**：200Hz控制频率
+✅ **高实时性**：100Hz控制频率
 ✅ **手动拖动**：主动端电机不使能，无阻力
 ✅ **ROS2集成**
 ✅ **8自由度**：控制7个关节 + 1个夹爪
@@ -64,7 +64,7 @@ ros2 launch openarmx_teleop_bimanual teleop_bimanual.launch.py \
     leader_left_can:=can1 \
     follower_right_prefix:=right \
     follower_left_prefix:=left \
-    control_rate_hz:=200
+    control_rate_hz:=100
 ```
 
 ---

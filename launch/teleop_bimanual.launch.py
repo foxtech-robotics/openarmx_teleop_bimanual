@@ -54,8 +54,8 @@ def generate_launch_description():
 
     control_rate_hz_arg = DeclareLaunchArgument(
         'control_rate_hz',
-        default_value='200',
-        description='控制循环频率 (Hz, 默认: 200)'
+        default_value='100',
+        description='控制循环频率 (Hz, 默认: 100)'
     )
 
     # 创建遥操作节点
